@@ -1,0 +1,8 @@
+2025-09-28 02:58:29 - Root Login is not disabled.
+2025-09-28 02:58:29 - Suggested command: 
+2025-09-28 02:58:29 - PermitEmptyPasswords is commented.
+2025-09-28 02:58:29 - Suggested command: 
+2025-09-28 02:59:27 - Root Login is not disabled.
+2025-09-28 02:59:27 - Suggested command: sed -i 's/PermitRootLogin.*/PermitRootLogin no/' /etc/ssh/sshd_config
+2025-09-28 02:59:28 - PermitEmptyPasswords is commented.
+2025-09-28 02:59:28 - Suggested command: sed -i 's/PermitEmptyPasswords.*/#&/' /etc/ssh/sshd_config
